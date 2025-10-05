@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: #414141;
+        }
+    </style>
+</head>
+<body>
+    <img src="https://images.pexels.com/photos/31653082/pexels-photo-31653082.jpeg" width="400px" alt="no image">
+
+    <img src=".\img.html.png" width="400px" alt="no image">
+    <picture>
+        <source srcset=".\img.html.png"/>
+        <img src=".\img.html.png" width="300px" alt="">
+    </picture>
+    <img src=".\img.html.png" usemap="#image-map">
+    <map name="image-map">
+        <area onclick="one()" target="" alt="" title="" href="" coords="290,44,354,104" shape="rect">
+        <area onclick="two()" target="" alt="" title="" href="" coords="32,68,107,103" shape="rect">
+    </map>
+    <script>
+        function one(){
+            alert("You click on one")
+        }
+        function one(){
+            alert("You click on two")
+        }
+    </script>
+</body>
+</html>
